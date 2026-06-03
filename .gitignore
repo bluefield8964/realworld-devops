@@ -1,0 +1,30 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local certificates and secrets
+nginx/certs/
+*.key
+*.crt
+*.pem
+
+# Logs
+*.log
+logs/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Docker / runtime data
+*.pid
+*.seed
+
+# Optional local overrides
+docker-compose.override.yml
+docker-compose.local.yml
